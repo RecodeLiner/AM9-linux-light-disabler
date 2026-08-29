@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3142", ATTRS{idProduct}=="a009", TAG+="systemd", ENV{SYSTEMD_WANTS}+="fifine-am9.service"
