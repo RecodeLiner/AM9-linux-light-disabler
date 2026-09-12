@@ -24,5 +24,7 @@ sudo install -m 644 "$SCRIPT_DIR/99-fifine-am9.rules" \
 sudo systemctl daemon-reload
 sudo udevadm control --reload-rules
 
+sudo systemctl restart fifine-am9.service || true
+
 echo "Installed."
 echo "Reconnect the FIFINE AM9 to test automatic lighting control."
